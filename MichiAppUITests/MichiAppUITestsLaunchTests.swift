@@ -1,13 +1,13 @@
 //
-//  grinder2UITestsLaunchTests.swift
-//  grinder2UITests
+//  MichiAppUITestsLaunchTests.swift
+//  MichiAppUITests
 //
 //  Created by Franco Cuya on 20/05/26.
 //
 
 import XCTest
 
-final class grinder2UITestsLaunchTests: XCTestCase {
+final class MichiAppUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

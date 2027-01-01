@@ -1,6 +1,6 @@
 //
-//  grinder2App.swift
-//  grinder2
+//  MichiAppApp.swift
+//  MichiApp
 //
 //  Created by Franco Cuya on 20/05/26.
 //
@@ -9,7 +9,7 @@ import SwiftUI
 import SwiftData
 
 @main
-struct grinder2App: App {
+struct MichiAppApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,

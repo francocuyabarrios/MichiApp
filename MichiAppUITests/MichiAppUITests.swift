@@ -1,13 +1,13 @@
 //
-//  grinder2UITests.swift
-//  grinder2UITests
+//  MichiAppUITests.swift
+//  MichiAppUITests
 //
 //  Created by Franco Cuya on 20/05/26.
 //
 
 import XCTest
 
-final class grinder2UITests: XCTestCase {
+final class MichiAppUITests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

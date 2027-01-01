@@ -12,50 +12,50 @@
 			containerPortal = A5ACB7732FBE04D90079BB7D /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = A5ACB77A2FBE04D90079BB7D;
-			remoteInfo = grinder2;
+			remoteInfo = MichiApp;
 		};
 		A5ACB7972FBE04DA0079BB7D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A5ACB7732FBE04D90079BB7D /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = A5ACB77A2FBE04D90079BB7D;
-			remoteInfo = grinder2;
+			remoteInfo = MichiApp;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		A5ACB77B2FBE04D90079BB7D /* grinder2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = grinder2.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A5ACB78C2FBE04DA0079BB7D /* grinder2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = grinder2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		A5ACB7962FBE04DA0079BB7D /* grinder2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = grinder2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5ACB77B2FBE04D90079BB7D /* MichiApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MichiApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5ACB78C2FBE04DA0079BB7D /* MichiAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MichiAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5ACB7962FBE04DA0079BB7D /* MichiAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MichiAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A5ACB79E2FBE04DA0079BB7D /* Exceptions for "grinder2" folder in "grinder2" target */ = {
+		A5ACB79E2FBE04DA0079BB7D /* Exceptions for "MichiApp" folder in "MichiApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = A5ACB77A2FBE04D90079BB7D /* grinder2 */;
+			target = A5ACB77A2FBE04D90079BB7D /* MichiApp */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A5ACB77D2FBE04D90079BB7D /* grinder2 */ = {
+		A5ACB77D2FBE04D90079BB7D /* MichiApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				A5ACB79E2FBE04DA0079BB7D /* Exceptions for "grinder2" folder in "grinder2" target */,
+				A5ACB79E2FBE04DA0079BB7D /* Exceptions for "MichiApp" folder in "MichiApp" target */,
 			);
-			path = grinder2;
+			path = MichiApp;
 			sourceTree = "<group>";
 		};
-		A5ACB78F2FBE04DA0079BB7D /* grinder2Tests */ = {
+		A5ACB78F2FBE04DA0079BB7D /* MichiAppTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = grinder2Tests;
+			path = MichiAppTests;
 			sourceTree = "<group>";
 		};
-		A5ACB7992FBE04DA0079BB7D /* grinder2UITests */ = {
+		A5ACB7992FBE04DA0079BB7D /* MichiAppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = grinder2UITests;
+			path = MichiAppUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,9 +88,9 @@
 		A5ACB7722FBE04D90079BB7D = {
 			isa = PBXGroup;
 			children = (
-				A5ACB77D2FBE04D90079BB7D /* grinder2 */,
-				A5ACB78F2FBE04DA0079BB7D /* grinder2Tests */,
-				A5ACB7992FBE04DA0079BB7D /* grinder2UITests */,
+				A5ACB77D2FBE04D90079BB7D /* MichiApp */,
+				A5ACB78F2FBE04DA0079BB7D /* MichiAppTests */,
+				A5ACB7992FBE04DA0079BB7D /* MichiAppUITests */,
 				A5ACB77C2FBE04D90079BB7D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -98,9 +98,9 @@
 		A5ACB77C2FBE04D90079BB7D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A5ACB77B2FBE04D90079BB7D /* grinder2.app */,
-				A5ACB78C2FBE04DA0079BB7D /* grinder2Tests.xctest */,
-				A5ACB7962FBE04DA0079BB7D /* grinder2UITests.xctest */,
+				A5ACB77B2FBE04D90079BB7D /* MichiApp.app */,
+				A5ACB78C2FBE04DA0079BB7D /* MichiAppTests.xctest */,
+				A5ACB7962FBE04DA0079BB7D /* MichiAppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A5ACB77A2FBE04D90079BB7D /* grinder2 */ = {
+		A5ACB77A2FBE04D90079BB7D /* MichiApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A5ACB79F2FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "grinder2" */;
+			buildConfigurationList = A5ACB79F2FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "MichiApp" */;
 			buildPhases = (
 				A5ACB7772FBE04D90079BB7D /* Sources */,
 				A5ACB7782FBE04D90079BB7D /* Frameworks */,
@@ -121,18 +121,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A5ACB77D2FBE04D90079BB7D /* grinder2 */,
+				A5ACB77D2FBE04D90079BB7D /* MichiApp */,
 			);
-			name = grinder2;
+			name = MichiApp;
 			packageProductDependencies = (
 			);
-			productName = grinder2;
-			productReference = A5ACB77B2FBE04D90079BB7D /* grinder2.app */;
+			productName = MichiApp;
+			productReference = A5ACB77B2FBE04D90079BB7D /* MichiApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		A5ACB78B2FBE04DA0079BB7D /* grinder2Tests */ = {
+		A5ACB78B2FBE04DA0079BB7D /* MichiAppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A5ACB7A42FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "grinder2Tests" */;
+			buildConfigurationList = A5ACB7A42FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "MichiAppTests" */;
 			buildPhases = (
 				A5ACB7882FBE04DA0079BB7D /* Sources */,
 				A5ACB7892FBE04DA0079BB7D /* Frameworks */,
@@ -144,18 +144,18 @@
 				A5ACB78E2FBE04DA0079BB7D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				A5ACB78F2FBE04DA0079BB7D /* grinder2Tests */,
+				A5ACB78F2FBE04DA0079BB7D /* MichiAppTests */,
 			);
-			name = grinder2Tests;
+			name = MichiAppTests;
 			packageProductDependencies = (
 			);
-			productName = grinder2Tests;
-			productReference = A5ACB78C2FBE04DA0079BB7D /* grinder2Tests.xctest */;
+			productName = MichiAppTests;
+			productReference = A5ACB78C2FBE04DA0079BB7D /* MichiAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		A5ACB7952FBE04DA0079BB7D /* grinder2UITests */ = {
+		A5ACB7952FBE04DA0079BB7D /* MichiAppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A5ACB7A72FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "grinder2UITests" */;
+			buildConfigurationList = A5ACB7A72FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "MichiAppUITests" */;
 			buildPhases = (
 				A5ACB7922FBE04DA0079BB7D /* Sources */,
 				A5ACB7932FBE04DA0079BB7D /* Frameworks */,
@@ -167,13 +167,13 @@
 				A5ACB7982FBE04DA0079BB7D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				A5ACB7992FBE04DA0079BB7D /* grinder2UITests */,
+				A5ACB7992FBE04DA0079BB7D /* MichiAppUITests */,
 			);
-			name = grinder2UITests;
+			name = MichiAppUITests;
 			packageProductDependencies = (
 			);
-			productName = grinder2UITests;
-			productReference = A5ACB7962FBE04DA0079BB7D /* grinder2UITests.xctest */;
+			productName = MichiAppUITests;
+			productReference = A5ACB7962FBE04DA0079BB7D /* MichiAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -199,7 +199,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A5ACB7762FBE04D90079BB7D /* Build configuration list for PBXProject "grinder2" */;
+			buildConfigurationList = A5ACB7762FBE04D90079BB7D /* Build configuration list for PBXProject "MichiApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -213,9 +213,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A5ACB77A2FBE04D90079BB7D /* grinder2 */,
-				A5ACB78B2FBE04DA0079BB7D /* grinder2Tests */,
-				A5ACB7952FBE04DA0079BB7D /* grinder2UITests */,
+				A5ACB77A2FBE04D90079BB7D /* MichiApp */,
+				A5ACB78B2FBE04DA0079BB7D /* MichiAppTests */,
+				A5ACB7952FBE04DA0079BB7D /* MichiAppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -271,12 +271,12 @@
 /* Begin PBXTargetDependency section */
 		A5ACB78E2FBE04DA0079BB7D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = A5ACB77A2FBE04D90079BB7D /* grinder2 */;
+			target = A5ACB77A2FBE04D90079BB7D /* MichiApp */;
 			targetProxy = A5ACB78D2FBE04DA0079BB7D /* PBXContainerItemProxy */;
 		};
 		A5ACB7982FBE04DA0079BB7D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = A5ACB77A2FBE04D90079BB7D /* grinder2 */;
+			target = A5ACB77A2FBE04D90079BB7D /* MichiApp */;
 			targetProxy = A5ACB7972FBE04DA0079BB7D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -295,7 +295,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = grinder2/Info.plist;
+				INFOPLIST_FILE = MichiApp/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -311,7 +311,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = fiei.grinder2;
+				PRODUCT_BUNDLE_IDENTIFIER = fiei.MichiApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -340,7 +340,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = grinder2/Info.plist;
+				INFOPLIST_FILE = MichiApp/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -356,7 +356,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = fiei.grinder2;
+				PRODUCT_BUNDLE_IDENTIFIER = fiei.MichiApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -499,7 +499,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = fiei.grinder2Tests;
+				PRODUCT_BUNDLE_IDENTIFIER = fiei.MichiAppTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
@@ -509,7 +509,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/grinder2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/grinder2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MichiApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MichiApp";
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Debug;
@@ -525,7 +525,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = fiei.grinder2Tests;
+				PRODUCT_BUNDLE_IDENTIFIER = fiei.MichiAppTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
@@ -535,7 +535,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/grinder2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/grinder2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MichiApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MichiApp";
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Release;
@@ -550,7 +550,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = fiei.grinder2UITests;
+				PRODUCT_BUNDLE_IDENTIFIER = fiei.MichiAppUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
@@ -560,7 +560,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = grinder2;
+				TEST_TARGET_NAME = MichiApp;
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Debug;
@@ -575,7 +575,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = fiei.grinder2UITests;
+				PRODUCT_BUNDLE_IDENTIFIER = fiei.MichiAppUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
@@ -585,7 +585,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = grinder2;
+				TEST_TARGET_NAME = MichiApp;
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Release;
@@ -593,7 +593,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A5ACB7762FBE04D90079BB7D /* Build configuration list for PBXProject "grinder2" */ = {
+		A5ACB7762FBE04D90079BB7D /* Build configuration list for PBXProject "MichiApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A5ACB7A22FBE04DA0079BB7D /* Debug */,
@@ -602,7 +602,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A5ACB79F2FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "grinder2" */ = {
+		A5ACB79F2FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "MichiApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A5ACB7A02FBE04DA0079BB7D /* Debug */,
@@ -611,7 +611,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A5ACB7A42FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "grinder2Tests" */ = {
+		A5ACB7A42FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "MichiAppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A5ACB7A52FBE04DA0079BB7D /* Debug */,
@@ -620,7 +620,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A5ACB7A72FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "grinder2UITests" */ = {
+		A5ACB7A72FBE04DA0079BB7D /* Build configuration list for PBXNativeTarget "MichiAppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A5ACB7A82FBE04DA0079BB7D /* Debug */,

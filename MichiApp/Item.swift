@@ -1,6 +1,6 @@
 //
 //  Item.swift
-//  grinder2
+//  MichiApp
 //
 //  Created by Franco Cuya on 20/05/26.
 //

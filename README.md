@@ -9,10 +9,6 @@ Juego clásico de Tic-Tac-Toe (Michi) desarrollado con **SwiftUI** y **Xcode**, 
 - Botones **Nueva** (siguiente ronda conservando el marcador) y **Reiniciar** (reinicia todo).
 - Interfaz adaptada para **iPhone** y **Apple Watch**.
 
-## Vista previa (Apple Watch)
-
-![MichiApp en Apple Watch](screenshots/watchos.png)
-
 ## Estructura del proyecto
 
 - `MichiApp/` — Versión para iOS.
@@ -29,3 +25,4 @@ Juego clásico de Tic-Tac-Toe (Michi) desarrollado con **SwiftUI** y **Xcode**, 
 1. Clona el repositorio:
    ```bash
    git clone [https://github.com/francocuyabarrios/MichiApp.git](https://github.com/francocuyabarrios/MichiApp.git)
+
